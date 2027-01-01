@@ -64,11 +64,7 @@ export type ParentList = {
 }[];
 
 export type XastChild =
-  | XastDoctype
-  | XastInstruction
-  | XastComment
-  | XastText
-  | XastElement;
+  XastDoctype | XastInstruction | XastComment | XastText | XastElement;
 
 export type XastRoot = {
   type: 'root';
